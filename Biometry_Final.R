@@ -202,7 +202,7 @@ plot_predictions(nb_deepreef_abun_vis, condition = c("DEPTH", "deep_reef")) +
 
 # The last analysis will show if there is a significant difference in species richness
 # on habitats with low vertical relief compared to all other types of habitats. The 
-# hypothesis is that there will be a lower abundance because vertical relief may offer
+# hypothesis is that there will be a lower abundance because high vertical relief may offer
 # more habitat for reef species than habitat with low vertical relief.
 
 low_reef <- reef$HABITAT_TYPE %in% c("Reef rubble - low vertical relief",
